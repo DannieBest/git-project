@@ -1,2 +1,2 @@
-console.log('welcome 1.');
-console.log('hello1234');
+console.log('welcome.');
+console.log('hello');

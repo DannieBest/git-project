@@ -1,1 +1,2 @@
-console.log('wisked');
+console.log('wicked');
+console.log('hello');
